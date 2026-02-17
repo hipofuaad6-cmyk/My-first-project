@@ -1,0 +1,9 @@
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\bin\Debug\TicTacToeGame.exe.config
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.csprojResolveAssemblyReference.cache
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.Form1.resources
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.Properties.Resources.resources
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.csproj.GenerateResource.Cache
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\bin\Debug\TicTacToeGame.exe
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\bin\Debug\TicTacToeGame.pdb
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.exe
+C:\Users\Administrator\Desktop\HTML\TicTacToeGame\TicTacToeGame\obj\Debug\TicTacToeGame.pdb

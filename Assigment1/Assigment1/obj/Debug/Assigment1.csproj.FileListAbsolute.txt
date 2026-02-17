@@ -1,0 +1,10 @@
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\bin\Debug\Assigment1.exe.config
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.csprojResolveAssemblyReference.cache
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.Form1.resources
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.Properties.Resources.resources
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.csproj.GenerateResource.Cache
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\bin\Debug\Assigment1.exe
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\bin\Debug\Assigment1.pdb
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.exe
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.pdb
+C:\Users\Administrator\Desktop\HTML\Assigment1\Assigment1\obj\Debug\Assigment1.Login.resources
